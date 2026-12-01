@@ -1,0 +1,25 @@
+{
+  "name": "tio-glock-sep",
+  "version": "0.1.0",
+  "description": "Local-first research index over the Stanford Encyclopedia of Philosophy: full-text search, entry graph, MCP server and CLI. Derived from writeonlycode/sep-api.",
+  "type": "module",
+  "bin": {
+    "sep": "bin/sep.js"
+  },
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "sep": "node bin/sep.js",
+    "mcp": "node mcp/server.js",
+    "test": "node --test test/*.test.js",
+    "eval": "node bin/sep.js eval"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "node-html-parser": "^7.0.1",
+    "zod": "^4.6.7"
+  }
+}
