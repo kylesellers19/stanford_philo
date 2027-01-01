@@ -60,7 +60,7 @@ for (t,) in db.execute('SELECT text FROM bib'):
 C={e:c for e,c in auth.items() if isinstance(e,str)}; df=Counter(k for c in C.values() for k in c); N=len(C)
 show=lambda k:full[k].most_common(1)[0][0] if full[k] else k.split(', ')[1]+' '+k.split(', ')[0]
 tw=[{k:n*np.log(N/df[k])/5 for k,n in C.get(i,Counter()).items() if n>1} for _,i,_ in T]
-tw=[{k:v/max(w.values()) for k,v in w.items()} if w else {} for w in tw]
+tw=[{k:v/(max(w.values()) or 1) for k,v in w.items()} if w else {} for w in tw]
 rows=[]
 for i,f in enumerate(U):
     o=np.argsort(-Z[i])[:5]; w=Counter()
