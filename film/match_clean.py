@@ -49,13 +49,13 @@ open(out/'handcheck_result.txt','w').write('\n'.join(rep)); print('\n'.join(rep)
 # thinkers: authors cited most in a topic's entry, relative to how widely they are cited across the SEP
 auth={};
 for e,t in db.execute('SELECT entry_id,text FROM bib ORDER BY entry_id,ord'):
-    m=re.match(r"^([A-Z][\w'’\-À-ž]+(?: [A-Z][\w'’\-À-ž]+)?), ([A-Z][\w.\-À-ž]*)",t.strip())
+    m=re.match(r"^([A-Z][\w'’\-À-ž]+(?: [A-Z][\w'’\-À-ž]+)?), ([A-Z][\w.\-À-ž]*)(?![\w.\-À-ž]| of )",t.strip())   # not "Augustine, City of God"
     if re.match(r'^[–—-]{2,}',t.strip()): k=auth.get((e,'last'))
     else: k=f'{m.group(1)}, {m.group(2)[0]}.' if m else None; auth[(e,'last')]=k
     if k: auth.setdefault(e,Counter())[k]+=1
 full=defaultdict(Counter)
 for (t,) in db.execute('SELECT text FROM bib'):
-    m=re.match(r"^([A-Z][\w'’\-À-ž]+(?: [A-Z][\w'’\-À-ž]+)?), ([A-Z][\w\-À-ž]{2,})",t.strip())
+    m=re.match(r"^([A-Z][\w'’\-À-ž]+(?: [A-Z][\w'’\-À-ž]+)?), ([A-Z][\w\-À-ž]{2,}(?: (?:de|von|van|du)(?=[ ,.]))?)",t.strip())   # keep "Simone de"
     if m: full[f'{m.group(1)}, {m.group(2)[0]}.'][m.group(2)+' '+m.group(1)]+=1
 C={e:c for e,c in auth.items() if isinstance(e,str)}; df=Counter(k for c in C.values() for k in c); N=len(C)
 show=lambda k:full[k].most_common(1)[0][0] if full[k] else k.split(', ')[1]+' '+k.split(', ')[0]

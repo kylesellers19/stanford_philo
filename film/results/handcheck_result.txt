@@ -1,0 +1,29 @@
+labelled films: 124 (62 to choose settings, 62 held out)
+settings (chunks, description weight, raw weight, topics per theme): (2, 0.3, 0, 2)
+choosing set: top theme right 0.69, in top two 0.87
+HELD OUT: top theme right 0.60, in top two 0.76, chance for top theme 0.15
+  miss: Underdog (2007): got Mind & machine / Nature & animals; accepted Nature & animals | Virtue & duty
+  miss: Wanted (2008): got War & violence / Power & oppression; accepted Freedom & fate | Virtue & duty | Justice & punishment
+  miss: The Infiltrator (2016): got Love & friendship / Happiness & good life; accepted Truth & deception | Justice & punishment | War & violence
+  miss: Dune: Part Two (2024): got Evil & faith / Freedom & fate; accepted Freedom & fate | War & violence | Power & oppression
+  miss: Beast (2022): got Power & oppression / Nature & animals; accepted Nature & animals | Family & upbringing
+  miss: Legally Blonde 2: Red, White & Blonde (2003): got Money & markets / Truth & deception; accepted Power & oppression | Nature & animals | Virtue & duty
+  miss: Brahms: The Boy II (2020): got Family & upbringing / Evil & faith; accepted Evil & faith | Death & meaning
+  miss: Rugrats in Paris (2000): got Mind & machine / Love & friendship; accepted Family & upbringing
+  miss: American Outlaws (2001): got Power & oppression / War & violence; accepted Justice & punishment | Money & markets | Virtue & duty
+  miss: No Reservations (2007): got Money & markets / Happiness & good life; accepted Love & friendship | Family & upbringing | Happiness & good life
+  miss: Jujutsu Kaisen 0 (2021): got Family & upbringing / Power & oppression; accepted Evil & faith | Death & meaning | Virtue & duty
+  miss: The Patriot (2000): got Power & oppression / War & violence; accepted War & violence | Family & upbringing | Justice & punishment
+  miss: Aladdin (2019): got Freedom & fate / Evil & faith; accepted Truth & deception | Love & friendship | Power & oppression
+  miss: No Escape (2015): got Power & oppression / War & violence; accepted Family & upbringing | War & violence
+  miss: Trap (2024): got Justice & punishment / War & violence; accepted Truth & deception | Family & upbringing | Evil & faith
+  miss: Suicide Squad (2016): got War & violence / Power & oppression; accepted Virtue & duty | Justice & punishment | Evil & faith
+  miss: Thor (2011): got Power & oppression / Virtue & duty; accepted Virtue & duty | Family & upbringing | War & violence
+  miss: Signs (2002): got Nature & animals / Death & meaning; accepted Evil & faith | Family & upbringing | Mind & machine
+  miss: Crouching Tiger, Hidden Dragon (2000): got Power & oppression / Justice & punishment; accepted Love & friendship | Virtue & duty | War & violence
+  miss: Machete Kills (2013): got Power & oppression / War & violence; accepted War & violence | Justice & punishment
+  miss: Cats (2019): got Happiness & good life / Nature & animals; accepted Nature & animals | Death & meaning
+  miss: Beauty and the Beast (2017): got Nature & animals / Freedom & fate; accepted Love & friendship | Self & identity
+  miss: The Boxtrolls (2014): got War & violence / Mind & machine; accepted Family & upbringing | Power & oppression | Truth & deception
+  miss: Miss Congeniality (2000): got Happiness & good life / Mind & machine; accepted Self & identity | Truth & deception | Power & oppression
+  miss: The Forbidden Kingdom (2008): got Evil & faith / Death & meaning; accepted Virtue & duty | Freedom & fate | War & violence

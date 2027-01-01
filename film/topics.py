@@ -18,7 +18,7 @@ Self & identity|self-deception|Someone lives in denial and deceives themselves a
 Self & identity|mental-disorder,mental-illness|Mental illness, delusion, obsession or multiple personalities.
 Self & identity|transformative-experience|A person is transformed by an experience into someone new; a makeover or reinvention of the self.
 Self & identity|personal-autonomy|Someone breaks away from others' expectations to choose their own life.
-Self & identity|addiction|Addiction to drugs or alcohol and the struggle to recover.
+Self & identity|addiction,weakness-will|Addiction to drugs or alcohol and the struggle to recover.
 Freedom & fate|fatalism|A prophecy or fate that characters try to escape; destiny cannot be avoided.
 Freedom & fate|freewill|Characters learn their choices are controlled and fight for free will.
 Freedom & fate|time-travel|Characters travel through time or relive the same day and try to change the past.
