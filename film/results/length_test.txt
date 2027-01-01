@@ -1,0 +1,8 @@
+n=523 films
+kind|median words|known-topic films hit in top 10|share of top 5 shared with full plot
+one line (first 25 words)|25|16/25|0.11|missed: ['I, Robot (film)', 'Arrival (film)', 'Inception', '12 Years a Slave (film)', 'Million Dollar Baby', 'The Adjustment Bureau', 'Source Code', 'Zero Dark Thirty', 'Never Let Me Go (2010 film)']
+opening summary|31|16/25|0.13|missed: ['I, Robot (film)', 'Arrival (film)', 'Inception', '12 Years a Slave (film)', 'Million Dollar Baby', 'The Adjustment Bureau', 'Source Code', 'Zero Dark Thirty', 'Never Let Me Go (2010 film)']
+plot, first 100 words|100|17/25|0.24|missed: ['Memento (film)', 'Arrival (film)', '12 Years a Slave (film)', 'Million Dollar Baby', 'The Adjustment Bureau', 'Source Code', 'Never Let Me Go (2010 film)', 'The Island (2005 film)']
+plot, first 200 words|180|16/25|0.32|missed: ['Memento (film)', 'Arrival (film)', 'Million Dollar Baby', 'The Adjustment Bureau', 'Source Code', 'Zero Dark Thirty', 'Never Let Me Go (2010 film)', 'The Island (2005 film)', 'Flight (2012 film)']
+plot, first 400 words|360|17/25|0.55|missed: ['Memento (film)', 'Arrival (film)', 'Million Dollar Baby', 'The Adjustment Bureau', 'Source Code', 'Zero Dark Thirty', 'The Island (2005 film)', 'Flight (2012 film)']
+full plot|619|18/25|1.00|missed: ['A.I. Artificial Intelligence', 'Memento (film)', 'Million Dollar Baby', 'The Adjustment Bureau', 'Zero Dark Thirty', 'Shame (2011 film)', 'Flight (2012 film)']

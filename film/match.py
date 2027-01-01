@@ -53,14 +53,15 @@ for f in films:
 E=embed(G); S=escore(E); Z=z(S); T=np.argsort(-Z,1)
 title=dict(db.execute('SELECT id,title FROM entries'))
 # thinkers: people with their own SEP entry, counted in the film's best-matching sections
-nm=lambda s:unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower()
+# keep case: lowercasing made surnames such as Prior, Broad and Green match ordinary words
+nm=lambda s:unicodedata.normalize('NFD',s).encode('ascii','ignore').decode()
 cat=dict(db.execute('SELECT id,title FROM catalog')); people={}
 for i,t in cat.items():
     m=re.match(r"^([A-Z][\w'’\- ]+), ([A-Z][\w.'’\- ]+)$",t)
     if m and i in title and not re.search(r'\b(and|of|in|the|for)\b',t): people[i]=nm(m.group(1)).strip()
 mono={'plato':'plato','aristotle':'aristotle','socrates':'socrates','augustine':'augustine','aquinas':'aquinas','epicurus':'epicurus','confucius':'confucius','laozi':'laozi','descartes':'descartes','kant':'kant'}
 for i,s in mono.items():
-    if i in title: people[i]=s
+    if i in title: people[i]=s.capitalize()
 cnt=Counter(people.values()); people={i:s for i,s in people.items() if cnt[s]==1 and len(s)>3}
 print(len(people),'thinkers; e.g.',list(people.items())[:12])
 pat=re.compile(r"\b("+"|".join(sorted(map(re.escape,people.values()),key=len,reverse=True))+r")\b"); inv={s:i for i,s in people.items()}
