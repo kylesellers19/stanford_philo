@@ -1,0 +1,146 @@
+thinkers: 67; ideas: 80; test films: 272 (136 to choose settings, 136 held out)
+settings (plot chunks pooled, weight on story description vs SEP section text, raw weight): (8, 0.7, 0)
+choosing set: top thinker right 0.35, in top three 0.58
+HELD OUT: top thinker right 0.45, in top three 0.56; by luck 0.02 and 0.06
+held-out score by how much weight the story descriptions get (0 = SEP section text only, 1 = descriptions only), best other settings on the choosing set:
+  description weight 0: top 0.15, top three 0.30
+  description weight 0.3: top 0.26, top three 0.48
+  description weight 0.5: top 0.32, top three 0.56
+  description weight 0.7: top 0.45, top three 0.56
+  description weight 1: top 0.40, top three 0.60
+  hit : Shutter Island: got Foucault / Epictetus / Descartes; accepted Foucault; Freud; Descartes
+  hit : Vanilla Sky: got Zhuangzi / Freud / Du Bois; accepted Descartes; Zhuangzi; Nozick
+  top3: The Matrix Resurrections: got Turing / Nozick / Frankfurt; accepted Plato; Descartes; Nozick
+  MISS: Room: got Levinas / Foucault / Epictetus; accepted Plato
+  hit : Free Guy: got Nozick / Ayn Rand / Parfit; accepted Plato; Nozick; Turing
+  hit : Tron: Legacy: got Nozick / Parfit / Turing; accepted Nozick
+  MISS: Hollow Man: got Kuhn / Turing / Hume; accepted Plato
+  top3: Chronicle: got Dewey / Plato / Frankfurt; accepted Nietzsche; Plato
+  MISS: Edge of Tomorrow: got Gandhi / Kuhn / Camus; accepted Nietzsche
+  MISS: Source Code: got Turing / Du Bois / Zhuangzi; accepted Nietzsche
+  hit : Ex Machina: got Turing / Nozick / Butler; accepted Turing
+  hit : A.I. Artificial Intelligence: got Turing / Nagel / Heidegger; accepted Turing
+  hit : Chappie: got Turing / Bentham / Nagel; accepted Turing
+  hit : The Creator: got Turing / Heidegger / Popper; accepted Turing
+  hit : The Imitation Game: got Turing / Walzer / Popper; accepted Turing; Kuhn
+  hit : 12 Years a Slave: got Douglass / Kant / Rousseau; accepted Douglass
+  hit : Harriet: got Douglass / Locke / Fanon; accepted Douglass
+  hit : The Woman King: got Douglass / Fanon / Beauvoir; accepted Fanon; Douglass
+  hit : Avatar: got Heidegger / Peter Singer / Ibn Khaldun; accepted Fanon; Spinoza; Heidegger
+  hit : The Lorax: got Heidegger / Thoreau / Spinoza; accepted Heidegger
+  hit : Milk: got Arendt / Foucault / Gandhi; accepted Arendt; Foucault
+  hit : Hacksaw Ridge: got Gandhi / Aquinas / Marcus Aurelius; accepted Gandhi; Aquinas
+  top3: A Hidden Life: got Aquinas / Locke / Gandhi; accepted Gandhi; Kant; Arendt
+  MISS: The Reader: got Wollstonecraft / Simone Weil / Locke; accepted Arendt
+  hit : Parasite: got Marx / Rawls / Bentham; accepted Marx; Hegel
+  MISS: Elysium: got Heidegger / Bentham / Nozick; accepted Marx
+  hit : Sorry to Bother You: got Marx / Mill / Ayn Rand; accepted Marx
+  MISS: The Favourite: got Wollstonecraft / Ibn Khaldun / Stanley Cavell; accepted Machiavelli; Hegel
+  MISS: The Ides of March: got Arendt / Mill / Sartre; accepted Machiavelli
+  MISS: The Death of Stalin: got Arendt / Foucault / Bentham; accepted Machiavelli
+  MISS: The Lion King: got Wittgenstein / Peter Singer / Douglass; accepted Machiavelli
+  top3: Marie Antoinette: got Beauvoir / Ibn Khaldun / Wollstonecraft; accepted Ibn Khaldun
+  hit : Gladiator: got Machiavelli / Ibn Khaldun / Gandhi; accepted Marcus Aurelius; Machiavelli; Ibn Khaldun
+  top3: Darkest Hour: got Arendt / Gandhi / Marcus Aurelius; accepted Marcus Aurelius
+  hit : The Bourne Identity: got Locke / Arendt / Foucault; accepted Locke
+  top3: Finding Dory: got Nagel / Locke / Leibniz; accepted Locke
+  top3: Unknown: got Descartes / Locke / Turing; accepted Locke
+  hit : Eternal Sunshine of the Spotless Mind: got Locke / Freud / Parfit; accepted Locke
+  MISS: Minari: got Thoreau / Marx / Fanon; accepted Locke
+  MISS: The Change-Up: got Epicurus / Nozick / Aristotle; accepted Descartes
+  top3: Amour: got Foucault / Simone Weil / Turing; accepted Simone Weil
+  MISS: Green Book: got Du Bois / Epicurus / Pascal; accepted Aristotle
+  MISS: Shrek: got Fanon / Nietzsche / Spinoza; accepted Aristotle
+  hit : The Karate Kid: got Aristotle / Confucius / Dewey; accepted Aristotle
+  hit : Creed: got Aristotle / Gandhi / Ayn Rand; accepted Aristotle
+  top3: Kung Fu Panda: got Wittgenstein / Aristotle / Nagel; accepted Aristotle; Buddha
+  hit : Wild: got Thoreau / Buddha / Epicurus; accepted Thoreau
+  hit : Nomadland: got Thoreau / Heidegger / Buddha; accepted Thoreau
+  MISS: Enchanted: got Aristotle / Zhuangzi / Machiavelli; accepted Rousseau
+  hit : The Legend of Tarzan: got Fanon / Douglass / Locke; accepted Rousseau; Fanon
+  MISS: Hanna: got Walzer / Frankfurt / Fanon; accepted Rousseau
+  MISS: The Purge: got Arendt / Gandhi / Bentham; accepted Hobbes
+  MISS: The Book of Eli: got Augustine / Thoreau / Camus; accepted Hobbes
+  top3: Civil War: got Arendt / Gandhi / Hobbes; accepted Hobbes
+  MISS: Devil: got Hume / Bentham / Philippa Foot; accepted Sartre
+  MISS: The Hateful Eight: got Walzer / Aquinas / Marcus Aurelius; accepted Sartre
+  hit : Eye in the Sky: got Walzer / Gandhi / Kant; accepted Philippa Foot; Bentham; Walzer
+  MISS: The Cabin in the Woods: got Kuhn / Peter Singer / Popper; accepted Bentham
+  MISS: Avengers: Infinity War: got Lucretius / Philippa Foot / Leibniz; accepted Bentham
+  hit : Snowden: got Bentham / Walzer / Heidegger; accepted Bentham
+  hit : The Lives of Others: got Bentham / Turing / Walzer; accepted Bentham; Popper
+  MISS: Equilibrium: got Gandhi / Arendt / Frankfurt; accepted Popper
+  top3: Divergent: got Mill / Nozick / Popper; accepted Popper
+  hit : Zero Dark Thirty: got Walzer / Bentham / Turing; accepted Walzer
+  hit : Sicario: got Walzer / Arendt / Foucault; accepted Walzer
+  MISS: The Prestige: got Butler / Locke / Plato; accepted Parfit
+  MISS: Moon: got Kuhn / Heidegger / Turing; accepted Parfit
+  MISS: Gemini Man: got Mozi / Walzer / Machiavelli; accepted Parfit
+  MISS: Mickey 17: got Philippa Foot / Fanon / Kuhn; accepted Parfit; Kant; Marx
+  MISS: Never Let Me Go: got Descartes / Leibniz / Lucretius; accepted Kant; Parfit
+  MISS: The Manchurian Candidate: got Gandhi / Walzer / Arendt; accepted Frankfurt
+  hit : Brother Bear: got Nagel / Peter Singer / Spinoza; accepted Nagel
+  hit : The Emperor's New Groove: got Nagel / Peter Singer / Ibn Khaldun; accepted Nagel
+  MISS: Nine Lives: got Adam Smith / Camus / Kierkegaard; accepted Nagel
+  hit : Chicken Run: got Peter Singer / Turing / Nagel; accepted Peter Singer
+  top3: Dolphin Tale: got Nagel / Peter Singer / Dewey; accepted Peter Singer
+  hit : The Exorcism of Emily Rose: got Hume / William James / Descartes; accepted Hume; Frankfurt
+  hit : The Reaping: got Hume / Descartes / Augustine; accepted Hume
+  MISS: Scooby-Doo: got Descartes / Plato / Du Bois; accepted Hume
+  MISS: Silence: got William James / Augustine / Hume; accepted Kierkegaard
+  MISS: Take Shelter: got Thoreau / Freud / Camus; accepted Kierkegaard; William James
+  top3: Heaven Is for Real: got Hume / William James / Aquinas; accepted William James
+  hit : Hereafter: got William James / Martha Nussbaum / Heidegger; accepted William James
+  hit : Father Stu: got Augustine / Aquinas / William James; accepted Augustine
+  MISS: The Strangers: got Bentham / Descartes / Levinas; accepted Augustine
+  MISS: The Bling Ring: got Bentham / Walzer / Epicurus; accepted Augustine; Pascal
+  MISS: The Gambler: got Marx / Bentham / Aristotle; accepted Schopenhauer; Pascal
+  hit : Requiem for a Dream: got Schopenhauer / Freud / Foucault; accepted Schopenhauer
+  top3: Somewhere: got Camus / Pascal / Adam Smith; accepted Pascal
+  hit : Sideways: got Epicurus / Stanley Cavell / Aristotle; accepted Epicurus
+  hit : Julie & Julia: got Epicurus / William James / Dewey; accepted Epicurus
+  MISS: A Good Year: got Adam Smith / Locke / Rawls; accepted Epicurus
+  MISS: 127 Hours: got Camus / Thoreau / Plato; accepted Epictetus
+  hit : All Is Lost: got Camus / Thoreau / Zhuangzi; accepted Epictetus; Camus
+  MISS: The Bucket List: got Epicurus / Leibniz / Bentham; accepted Heidegger
+  MISS: 50/50: got Buddha / Epicurus / Martha Nussbaum; accepted Heidegger
+  hit : The Fault in Our Stars: got Martha Nussbaum / Simone Weil / Nietzsche; accepted Heidegger; Martha Nussbaum
+  hit : Rabbit Hole: got Martha Nussbaum / Descartes / Lucretius; accepted Martha Nussbaum
+  hit : The Descendants: got Martha Nussbaum / Bentham / Simone Weil; accepted Martha Nussbaum
+  MISS: Up: got Camus / Zhuangzi / Leibniz; accepted Buddha; Martha Nussbaum; Levinas
+  MISS: Seven Pounds: got Philippa Foot / Bentham / Peter Singer; accepted Bernard Williams
+  MISS: Match Point: got Murdoch / Martha Nussbaum / Augustine; accepted Lucretius; Bernard Williams
+  MISS: The Butterfly Effect: got Nietzsche / Freud / Du Bois; accepted Leibniz
+  MISS: The Flash: got Nietzsche / Parfit / Lucretius; accepted Leibniz
+  MISS: The Blind Side: got Dewey / Aristotle / Butler; accepted Levinas
+  MISS: Gran Torino: got Douglass / Marcus Aurelius / Foucault; accepted Levinas
+  MISS: Monsters, Inc.: got Nozick / Nagel / Heidegger; accepted Levinas; Buber
+  MISS: How to Train Your Dragon: got Ibn Khaldun / Camus / Wittgenstein; accepted Buber
+  MISS: Lars and the Real Girl: got Turing / Thoreau / Simone Weil; accepted Buber
+  MISS: Black Swan: got Butler / Aristotle / Arendt; accepted Freud
+  hit : It Chapter Two: got Freud / Schopenhauer / Locke; accepted Freud
+  hit : Unsane: got Foucault / Epictetus / Freud; accepted Foucault
+  MISS: Brokeback Mountain: got Stanley Cavell / Martha Nussbaum / Buber; accepted Foucault
+  hit : The Danish Girl: got Butler / Foucault / Beauvoir; accepted Butler; Foucault
+  hit : White Chicks: got Butler / Parfit / Aristotle; accepted Butler
+  MISS: The Farewell: got William James / Heidegger / Martha Nussbaum; accepted Confucius
+  MISS: Coco: got Locke / Parfit / Levinas; accepted Confucius
+  MISS: Whale Rider: got Dewey / Fanon / Leibniz; accepted Beauvoir; Confucius
+  top3: Brave: got Ibn Khaldun / Spinoza / Confucius; accepted Beauvoir; Confucius
+  hit : Pride & Prejudice: got Wollstonecraft / Stanley Cavell / Martha Nussbaum; accepted Wollstonecraft; Murdoch
+  hit : The Duchess: got Wollstonecraft / Beauvoir / Confucius; accepted Wollstonecraft
+  hit : It's Complicated: got Stanley Cavell / Epicurus / Aristotle; accepted Stanley Cavell
+  hit : Hope Springs: got Stanley Cavell / Wollstonecraft / Epicurus; accepted Stanley Cavell
+  hit : Ticket to Paradise: got Stanley Cavell / Aristotle / Zhuangzi; accepted Stanley Cavell
+  hit : Chocolat: got Epicurus / Confucius / Spinoza; accepted Mill; Epicurus
+  hit : Get Out: got Du Bois / Nagel / Descartes; accepted Du Bois; Frankfurt
+  MISS: BlacKkKlansman: got Arendt / Gandhi / Bentham; accepted Du Bois
+  hit : Freedom Writers: got Dewey / Wollstonecraft / Aristotle; accepted Dewey
+  hit : The Great Debaters: got Dewey / Mill / Kant; accepted Dewey
+  hit : Joy: got Adam Smith / Heidegger / Ayn Rand; accepted Adam Smith
+  hit : Air: got Adam Smith / Heidegger / Ayn Rand; accepted Adam Smith
+  MISS: Steve Jobs: got Butler / Turing / Parfit; accepted Ayn Rand; Adam Smith
+  MISS: Atlas Shrugged: Part I: got Heidegger / Adam Smith / Marx; accepted Ayn Rand
+  MISS: Concussion: got Foucault / Hume / Kant; accepted Kuhn
+  MISS: Alice in Wonderland: got Leibniz / Ibn Khaldun / Hegel; accepted Zhuangzi
+  hit : Waking Life: got Zhuangzi / William James / Leibniz; accepted Zhuangzi; Descartes

@@ -40,7 +40,7 @@ Nietzsche|nietzsche,nietzsche-moral-political|Eternal recurrence: would you live
 William James|james|The will to believe and the varieties of religious experience|An ordinary person has visions or a mystical encounter that changes their life.
 Du Bois|dubois,double-consciousness|Double consciousness: seeing yourself through others' eyes|A Black character lives between two worlds and sees themselves through white eyes.
 Douglass|frederick-douglass,douglass|Resisting the slaver makes a slave a man|An enslaved person fights back and escapes to freedom.
-Freud|freud,psychoanalysis|Repressed wishes return as dreams and symptoms|A buried childhood trauma returns in nightmares and disturbed behaviour.
+Freud|freud,psychoanalysis,feminism-psychoanalysis|Repressed wishes return as dreams and symptoms|A buried childhood trauma returns in nightmares and disturbed behaviour.
 Dewey|dewey,dewey-political|Education is learning by doing, and democracy a way of life|An unconventional teacher inspires difficult students.
 Wittgenstein|wittgenstein|Meaning is use, and we may not understand a lion that talks|People struggle to communicate across a language or species barrier.
 Heidegger|heidegger|Being toward death makes a life your own|Someone told they will soon die starts to live authentically.
@@ -74,7 +74,7 @@ Zhuangzi|zhuangzi|Am I a man dreaming of being a butterfly?|Dream worlds and wak
 Confucius|confucius|Family duty and ritual hold society together|A child must honour parents, elders and family tradition.
 Buddha|buddha|Suffering comes from craving, and letting go ends it|A proud or grieving person gives up attachment and finds peace.
 Mozi|mohism,mozi|Care for everyone alike, not just your own|A hero protects strangers and the whole world rather than only their own kin.
-Ibn Khaldun|ibn-khaldun|Empires rise on solidarity and rot in luxury|A dynasty or empire grows strong, then falls through decadence and infighting.
+Ibn Khaldun|ibn-khaldun,medieval-political|Empires rise on solidarity and rot in luxury|A dynasty or empire grows strong, then falls through decadence and infighting.
 Gandhi|gandhi,civil-disobedience|Nonviolence is stronger than force|A leader refuses violence and answers hatred with peaceful resistance.
 Ayn Rand|ayn-rand|The creator owes nothing to the crowd|A brilliant, selfish individual builds something great against a mediocre crowd.
 Murdoch|murdoch|Love is the hard discovery that someone else is real|A self-absorbed person slowly sees someone they misjudged as they really are and falls in love.
