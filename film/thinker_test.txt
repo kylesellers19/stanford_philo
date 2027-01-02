@@ -1,0 +1,276 @@
+# Written by Claude from knowledge of each film BEFORE the thinker match was run. title|year|acceptable thinkers
+Inception|2010|Descartes;Zhuangzi
+Shutter Island|2010|Foucault;Freud;Descartes
+Total Recall|2012|Descartes;Locke
+Vanilla Sky|2001|Descartes;Zhuangzi;Nozick
+The Matrix Reloaded|2003|Plato;Descartes;Nozick
+The Matrix Resurrections|2021|Plato;Descartes;Nozick
+The Village|2004|Plato
+Room|2015|Plato
+Don't Worry Darling|2022|Plato;Nozick;Beauvoir
+Free Guy|2021|Plato;Nozick;Turing
+Ready Player One|2018|Nozick
+Tron: Legacy|2010|Nozick
+Surrogates|2009|Nozick
+Hollow Man|2000|Plato
+The Invisible Man|2020|Plato
+Chronicle|2012|Nietzsche;Plato
+Limitless|2011|Nietzsche
+Edge of Tomorrow|2014|Nietzsche
+Happy Death Day|2017|Nietzsche
+Source Code|2011|Nietzsche
+Before I Fall|2017|Nietzsche
+Ex Machina|2015|Turing
+Her|2013|Turing;Buber
+A.I. Artificial Intelligence|2001|Turing
+I, Robot|2004|Turing
+Chappie|2015|Turing
+M3GAN|2022|Turing
+The Creator|2023|Turing
+Transcendence|2014|Turing
+The Imitation Game|2014|Turing;Kuhn
+WALL·E|2008|Turing;Heidegger;Buber
+12 Years a Slave|2013|Douglass
+Django Unchained|2012|Douglass
+Harriet|2019|Douglass
+The Birth of a Nation|2016|Douglass
+The Woman King|2022|Fanon;Douglass
+RRR|2022|Fanon
+Avatar|2009|Fanon;Spinoza;Heidegger
+Avatar: The Way of Water|2022|Fanon;Spinoza;Heidegger
+The Lorax|2012|Heidegger
+Selma|2014|Gandhi;Arendt
+Milk|2008|Arendt;Foucault
+Suffragette|2015|Arendt;Wollstonecraft
+Hacksaw Ridge|2016|Gandhi;Aquinas
+Invictus|2009|Gandhi
+A Hidden Life|2019|Gandhi;Kant;Arendt
+Kingdom of Heaven|2005|Aquinas
+The Reader|2008|Arendt
+The Zone of Interest|2023|Arendt
+Parasite|2019|Marx;Hegel
+Snowpiercer|2014|Marx
+Elysium|2013|Marx
+In Time|2011|Marx
+Sorry to Bother You|2018|Marx
+Triangle of Sadness|2022|Hegel;Marx
+The Favourite|2018|Machiavelli;Hegel
+Phantom Thread|2017|Hegel
+The Ides of March|2011|Machiavelli
+Vice|2018|Machiavelli
+The Death of Stalin|2018|Machiavelli
+The Other Boleyn Girl|2008|Machiavelli
+The Lion King|2019|Machiavelli
+Star Wars: Episode III - Revenge of the Sith|2005|Machiavelli;Ibn Khaldun
+Marie Antoinette|2006|Ibn Khaldun
+House of Gucci|2021|Ibn Khaldun;Machiavelli
+Gladiator|2000|Marcus Aurelius;Machiavelli;Ibn Khaldun
+Fury|2014|Marcus Aurelius
+Darkest Hour|2017|Marcus Aurelius
+Memento|2001|Locke
+The Bourne Identity|2002|Locke
+50 First Dates|2004|Locke
+Finding Dory|2016|Locke
+The Vow|2012|Locke
+Unknown|2011|Locke
+The Majestic|2001|Locke
+Eternal Sunshine of the Spotless Mind|2004|Locke
+Open Range|2003|Locke
+Minari|2021|Locke
+Freaky Friday|2003|Descartes
+The Change-Up|2011|Descartes
+Overboard|2018|Rawls
+The Upside|2019|Simone Weil;Aristotle;Rawls
+Amour|2012|Simone Weil
+The Theory of Everything|2014|Simone Weil;Kuhn
+Green Book|2018|Aristotle
+The King's Speech|2010|Aristotle
+Shrek|2001|Aristotle
+The Peanut Butter Falcon|2019|Aristotle
+The Karate Kid|2010|Aristotle
+Coach Carter|2005|Aristotle
+Creed|2015|Aristotle
+Million Dollar Baby|2004|Aristotle
+Kung Fu Panda|2008|Aristotle;Buddha
+Into the Wild|2007|Thoreau
+Wild|2014|Thoreau
+Captain Fantastic|2016|Thoreau;Rousseau
+Nomadland|2021|Thoreau
+Elf|2003|Rousseau
+Enchanted|2007|Rousseau
+The Jungle Book|2016|Rousseau
+The Legend of Tarzan|2016|Rousseau;Fanon
+The New World|2005|Rousseau;Fanon
+Hanna|2011|Rousseau
+The Road|2009|Hobbes
+The Purge|2013|Hobbes
+Mad Max: Fury Road|2015|Hobbes
+The Book of Eli|2010|Hobbes
+28 Days Later|2003|Hobbes
+Civil War|2024|Hobbes
+The Mist|2007|Hobbes;Sartre
+Devil|2010|Sartre
+Carnage|2011|Sartre
+The Hateful Eight|2015|Sartre
+Saw|2004|Sartre;Philippa Foot
+Eye in the Sky|2016|Philippa Foot;Bentham;Walzer
+Knock at the Cabin|2023|Philippa Foot;Bentham;Kierkegaard
+The Cabin in the Woods|2012|Bentham
+Watchmen|2009|Bentham
+Avengers: Infinity War|2018|Bentham
+Eagle Eye|2008|Bentham
+Snowden|2016|Bentham
+The Circle|2017|Bentham
+The Lives of Others|2007|Bentham;Popper
+V for Vendetta|2006|Popper
+Equilibrium|2002|Popper
+The Hunger Games|2012|Popper;Marx;Hobbes
+Divergent|2014|Popper
+The Giver|2014|Popper;Plato
+Zero Dark Thirty|2012|Walzer
+Munich|2005|Walzer
+Sicario|2015|Walzer
+Body of Lies|2008|Walzer
+The Prestige|2006|Parfit
+The 6th Day|2000|Parfit
+Moon|2009|Parfit
+Us|2019|Parfit
+Gemini Man|2019|Parfit
+Oblivion|2013|Parfit
+Mickey 17|2025|Parfit;Kant;Marx
+The Island|2005|Parfit;Kant;Plato
+Never Let Me Go|2010|Kant;Parfit
+My Sister's Keeper|2009|Kant
+The Manchurian Candidate|2004|Frankfurt
+Upgrade|2018|Frankfurt
+Brother Bear|2003|Nagel
+The Shaggy Dog|2006|Nagel
+The Emperor's New Groove|2000|Nagel
+The Princess and the Frog|2009|Nagel
+Nine Lives|2016|Nagel
+Rise of the Planet of the Apes|2011|Peter Singer
+Chicken Run|2000|Peter Singer
+Blackfish|2013|Peter Singer
+Dolphin Tale|2011|Peter Singer
+Arrival|2016|Wittgenstein
+The Exorcism of Emily Rose|2005|Hume;Frankfurt
+Magic in the Moonlight|2014|Hume
+The Reaping|2007|Hume
+The Last Exorcism|2010|Hume
+Scooby-Doo|2002|Hume
+Inside Out|2015|Hume;Martha Nussbaum
+Silence|2016|Kierkegaard
+The Polar Express|2004|Kierkegaard
+Take Shelter|2011|Kierkegaard;William James
+Life of Pi|2012|Kierkegaard;William James
+Heaven Is for Real|2014|William James
+The Shack|2017|William James
+Hereafter|2010|William James
+The Case for Christ|2017|Augustine;Kierkegaard
+Father Stu|2022|Augustine
+Jesus Revolution|2023|Augustine;William James
+The Strangers|2008|Augustine
+Funny Games|2008|Augustine
+The Bling Ring|2013|Augustine;Pascal
+Uncut Gems|2019|Schopenhauer;Pascal
+The Gambler|2014|Schopenhauer;Pascal
+Shame|2011|Schopenhauer;Pascal
+Requiem for a Dream|2000|Schopenhauer
+Beautiful Boy|2018|Schopenhauer
+Somewhere|2010|Pascal
+The Great Beauty|2013|Pascal
+Sideways|2004|Epicurus
+Chef|2014|Epicurus
+Julie & Julia|2009|Epicurus
+Under the Tuscan Sun|2003|Epicurus
+A Good Year|2006|Epicurus
+Unbroken|2014|Epictetus
+127 Hours|2010|Epictetus
+The Diving Bell and the Butterfly|2007|Epictetus
+All Is Lost|2013|Epictetus;Camus
+Inside Llewyn Davis|2013|Camus
+The Bucket List|2007|Heidegger
+Last Holiday|2006|Heidegger
+50/50|2011|Heidegger
+Living|2022|Heidegger
+The Fault in Our Stars|2014|Heidegger;Martha Nussbaum
+Manchester by the Sea|2016|Martha Nussbaum;Bernard Williams
+Rabbit Hole|2010|Martha Nussbaum
+In the Bedroom|2001|Martha Nussbaum
+The Descendants|2011|Martha Nussbaum
+Hamnet|2025|Martha Nussbaum
+Up|2009|Buddha;Martha Nussbaum;Levinas
+Spring, Summer, Fall, Winter... and Spring|2004|Buddha
+Seven Pounds|2008|Bernard Williams
+The Machinist|2004|Bernard Williams
+Match Point|2005|Lucretius;Bernard Williams
+The Family Man|2000|Leibniz
+The Butterfly Effect|2004|Leibniz
+Shrek Forever After|2010|Leibniz
+The Flash|2023|Leibniz
+Everything Everywhere All at Once|2022|Leibniz;Camus;Parfit
+The Blind Side|2009|Levinas
+Ice Age|2002|Levinas
+Gran Torino|2008|Levinas
+Despicable Me|2010|Levinas
+Monsters, Inc.|2001|Levinas;Buber
+Lilo & Stitch|2002|Levinas;Buber
+How to Train Your Dragon|2010|Buber
+The Shape of Water|2017|Buber
+Lars and the Real Girl|2007|Buber
+Bumblebee|2018|Buber
+Black Swan|2010|Freud
+A Dangerous Method|2011|Freud
+It Chapter Two|2019|Freud
+Split|2017|Freud
+Unsane|2018|Foucault
+Escape Plan|2013|Foucault
+Brokeback Mountain|2005|Foucault
+Love, Simon|2018|Foucault
+The Danish Girl|2015|Butler;Foucault
+She's the Man|2006|Butler
+White Chicks|2004|Butler
+Big Momma's House|2000|Butler
+Mulan|2020|Butler;Confucius;Beauvoir
+The Farewell|2019|Confucius
+Crazy Rich Asians|2018|Confucius
+Coco|2017|Confucius
+Bend It Like Beckham|2003|Beauvoir;Confucius
+Whale Rider|2003|Beauvoir;Confucius
+Barbie|2023|Beauvoir
+Brave|2012|Beauvoir;Confucius
+Mona Lisa Smile|2003|Wollstonecraft;Beauvoir;Dewey
+Little Women|2019|Wollstonecraft;Beauvoir
+Pride & Prejudice|2005|Wollstonecraft;Murdoch
+Becoming Jane|2007|Wollstonecraft
+The Duchess|2008|Wollstonecraft
+The Proposal|2009|Murdoch
+It's Complicated|2009|Stanley Cavell
+Crazy, Stupid, Love|2011|Stanley Cavell
+Hope Springs|2012|Stanley Cavell
+Mr. & Mrs. Smith|2005|Stanley Cavell
+Ticket to Paradise|2022|Stanley Cavell
+Footloose|2011|Mill
+Chocolat|2000|Mill;Epicurus
+Billy Elliot|2000|Mill
+Get Out|2017|Du Bois;Frankfurt
+The Hate U Give|2018|Du Bois
+BlacKkKlansman|2018|Du Bois
+American Fiction|2023|Du Bois
+Freedom Writers|2007|Dewey
+School of Rock|2003|Dewey
+The Great Debaters|2007|Dewey
+The Founder|2017|Adam Smith
+Joy|2015|Adam Smith
+The Pursuit of Happyness|2006|Adam Smith
+Air|2023|Adam Smith
+The Social Network|2010|Adam Smith;Ayn Rand
+Steve Jobs|2015|Ayn Rand;Adam Smith
+The Aviator|2004|Ayn Rand;Adam Smith
+Atlas Shrugged: Part I|2011|Ayn Rand
+Moneyball|2011|Kuhn
+Concussion|2015|Kuhn
+Wonder Woman|2017|Mozi
+Alice in Wonderland|2010|Zhuangzi
+Spirited Away|2002|Zhuangzi
+Waking Life|2001|Zhuangzi;Descartes
